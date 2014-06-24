@@ -8,7 +8,9 @@ Size: 440 x 280px
 4 Badges are displayed on Campus Homepages and can be handled in 2 different ways. 
 * Static badge
 * Event badge
+
 --
+
 ### The Static Badge
 Static badges are not associated with event posts. They use a custom image, title, date, and link for flexibility and take precedence over event posts. Static badges might have a start/end date or they might be infinite. That's what's great about them, it's up to you. 
 
