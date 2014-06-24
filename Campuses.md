@@ -6,6 +6,13 @@
 ### Adding a Campus
 This should only be done by the web administrator. SuperAdmins can navigate to My Sites > Sites > Add new. This will start a fresh campus from scratch ready to be populated by content.
 
+The campus will not be able to visible until you set up a few things. You first need to create a Home page. This should be titled "Home" with the page template "Campus Homepage". Then set this page to display at home (settings > reading > Front Page -> "Home").
+
+Then, you'll create 4 menus. Head over to the [menu docs](https://github.com/bamboocreative/baysidechurch/wiki/Custom-Menus) for the menus you should create.
+
+Now, you're _really_ ready to start inputting content.
+
+
 --
 
 ### Editing a Campus
