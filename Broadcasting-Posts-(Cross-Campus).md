@@ -1,0 +1,15 @@
+1. Overview
+2. How-to
+
+----
+
+### Overview
+Page & event broadcasting is only available to SuperAdmins. This is a great way to either push posts or link posts together. 
+* **Pushing posts** is a one time push. Page A creates page B. When page A is updated, page B remains constant. In this case, page B becomes its own independant page.
+* **Linking posts** is a physical link to the original post. Page A creates page B and C. Each time page A is updated, page B and C are also updated. Updates to page B and C will eventually get overwritten. In this case, page B and C become identical copies of Page A.
+
+
+--
+
+### How to Broadcast
+All of the broadcast options can be found in the right sidebar while editing pages and events titled "Broadcast".
