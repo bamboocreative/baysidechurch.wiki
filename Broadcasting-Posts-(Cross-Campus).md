@@ -13,3 +13,8 @@ Page & event broadcasting is only available to SuperAdmins. This is a great way 
 
 ### How to Broadcast
 All of the broadcast options can be found in the right sidebar while editing pages and events titled "Broadcast".
+
+1. To link posts, select all 3 options:  "Link this post to its children, Custom fields, and Taxonomies"
+1. To push posts, deselect "Link this post to its children".
+1. (If campuses are hidden) Select "Show all" to show all the campuses.
+1. Select campuses to broadcast to. Can be 1 or all. _Note: No need to broadcast to the "Bayside Church" campus._
