@@ -1,6 +1,5 @@
-Garrett Boatman 
 1. [Adding a Campus](#adding-a-campus)
-2. [Editing a Campus](editing-a-campus)
+2. [Editing a Campus](#editing-a-campus)
 
 ----
 
