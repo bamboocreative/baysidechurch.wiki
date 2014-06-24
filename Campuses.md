@@ -10,7 +10,7 @@ The campus will throw errors until you set up a few things. You first need to cr
 
 Then, you'll create 4 menus. Head over to the [menu docs](https://github.com/bamboocreative/baysidechurch/wiki/Custom-Menus) for the menus you should create.
 
-Now, you're _really_ ready to start inputting content.
+Now, you're _really_ ready to start inputting content. You can start with the campus "Options" in the left sidebar.
 
 
 --
