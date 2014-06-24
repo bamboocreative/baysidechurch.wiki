@@ -1,11 +1,12 @@
 1. [Static Badges](#the-static-badge)
 2. [Event Badges](the-event-badges)
+----
 Size: 440 x 280px
 
 4 Badges are displayed on Campus Homepages and can be handled in 2 different ways. 
 * Static badge
 * Event badge
-
+--
 ### The Static Badge
 Static badges are not associated with event posts. They use a custom image, title, date, and link for flexibility and take precedence over event posts. Static badges might have a start/end date or they might be infinite. That's what's great about them, it's up to you. 
 
@@ -14,7 +15,7 @@ To create a static badge:
 * Find the "Static Badges" field group
 * Add your content and follow the instructions
 * (If you've set a deactivation date, no need to remove the static badge once it expires. That badge will be ignored from then on)
-
+--
 ### The Event Badge
 Event badges are associated with event posts and order by event start date . They must have a deactivation date and are linked to the event post they represent.
 
