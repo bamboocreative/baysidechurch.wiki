@@ -17,7 +17,9 @@ To create a static badge:
 * Find the "Static Badges" field group
 * Add your content and follow the instructions
 * (If you've set a deactivation date, no need to remove the static badge once it expires. That badge will be ignored from then on)
+
 --
+
 ### The Event Badge
 Event badges are associated with event posts and order by event start date . They must have a deactivation date and are linked to the event post they represent.
 
@@ -30,5 +32,6 @@ To create an event badge:
 --
 
 USE CASES:
-If the bridge is having an event tomorrow night you'd like the feature, this would be a great use of the Event Badge. It will order
+If the bridge is having an event tomorrow night you'd like the feature, this would be a great use of the Event Badge.
+
 If easter is one month away, but you'd like to feature it in the first column, this would be a great use of the Static Badge.
