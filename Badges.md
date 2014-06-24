@@ -1,6 +1,8 @@
 1. [Static Badges](#the-static-badge)
 2. [Event Badges](the-event-badges)
+
 ----
+
 Size: 440 x 280px
 
 4 Badges are displayed on Campus Homepages and can be handled in 2 different ways. 
