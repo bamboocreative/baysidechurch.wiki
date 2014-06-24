@@ -55,11 +55,11 @@ Note: A meta box in the sidebar may display in your event editor called "Locatio
 --
 
 ### Adding an Event
-Navigate to the campus hosting the event. (Or simply log in if your user isn't a Super Admin)
-Find "Events" in the Admin dashboard left sidebar. Under this, select "Add New"
-Add title as well as mandatory fields such as dates and description.
-(Recommended) Add additional fields such as location, video, registration call to action.
-Add Ministry category this event belongs to.
+1. Navigate to the campus hosting the event. (Or simply log in if your user isn't a Super Admin)
+2. Find "Events" in the Admin dashboard left sidebar. Under this, select "Add New"
+3. Add title as well as mandatory fields such as dates and description.
+4. (Recommended) Add additional fields such as location, video, registration call to action.
+5. Add Ministry category this event belongs to.
 
 --
 
@@ -80,5 +80,5 @@ There is a separate Meta Box on each Event post editor for Badges. Check the Bad
 --
 
 ### Misc Details
-To hide an event from archives, choose "hidden" as an event category.
-At the moment, the support for cross-campus events is sparse.
+* To hide an event from archives, choose "hidden" as an event category.
+* At the moment, the support for cross-campus events is sparse.
