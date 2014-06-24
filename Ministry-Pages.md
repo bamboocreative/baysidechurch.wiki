@@ -53,4 +53,4 @@ Check the Repository documentation for more all info.
 --
 
 ### Misc Info
-Currently, support for multi-campus ministries is in Beta.
+* Currently, support for multi-campus ministries is in Beta.
