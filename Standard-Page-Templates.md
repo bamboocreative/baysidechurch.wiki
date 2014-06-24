@@ -1,4 +1,3 @@
-OVERVIEW
 Standard pages can be created for any purpose, although their capabilities are simple.
 
 They support:
@@ -6,6 +5,8 @@ They support:
 * Title
 * Content
 * Repository
+
+--
 
 1. To add a background image, upload an image as the page's "featured image" in the right sidebar. 1300px wide is a good size, The height of the image will be auto positioned to 300px.
 
