@@ -1,7 +1,7 @@
 Repositories exist on either a Ministry Page or a Standard Page.
 When any of the above page templates are selected, the Repository section will show up as a meta box while editing that page. 
 
-* If there is at least one active repository item, the page will display the section, titled "{{postname}} Items".
+* If there is at least one active repository item, the page will display the section with its custom title.
 * Repositories are limited to 6 Items. 
 
 To add a repository item, select the "add item" button in the meta box.
