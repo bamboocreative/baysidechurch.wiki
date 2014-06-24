@@ -1,5 +1,5 @@
 1. [Static Badges](#the-static-badge)
-2. [Event Badges](the-event-badges)
+2. [Event Badges](#the-event-badges)
 
 ----
 
