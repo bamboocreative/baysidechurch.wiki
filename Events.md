@@ -1,10 +1,10 @@
-1. Event Archive 
-2. Event View
-3. Event Locations
-4. Adding an Event
-5. Managing Categories
-6. Badges
-7. Misc Details
+1. [Event Archive](#event-archive)
+2. [Event View](#event-view)
+3. [Event Locations](#event-locations)
+4. [Adding an Event](#adding-an-event)
+5. [Managing Categories](#managing-categories)
+6. [Badges](#badges)
+7. [Misc Details](#misc-details)
 
 ---
 
