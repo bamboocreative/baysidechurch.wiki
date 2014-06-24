@@ -1,0 +1,84 @@
+1. Event Archive 
+2. Event View
+3. Event Locations
+4. Adding an Event
+5. Managing Categories
+6. Badges
+7. Misc Details
+
+---
+
+### Event Archive 
+The archive view is shown on the "/events" page as well as Ministry and Campus pages. The archive will display the event thumbnail, a trimmed description, and some event details with a "read more" button.
+
+**Events Page** -
+All events will display on the "/events " page.
+* controller: event-archive.php
+* view: event-archive.twig
+
+**Ministry Pages** -
+Events tied to a category will be displayed on ministry pages. For example, an event might be created and selected as a  "Mens" category event. While editing a ministry page, there is a field to pull in custom categories for events. On the Men's Ministry page, the "Event Categories" field should include "Mens".
+* controller: page-ministry.php
+* view: ministrypage.twig
+
+**Campus Pages** -
+Events only with the category "Homepage" will be displayed on the campus home pages. These events will sort "featured" first.
+* controller: page-campus.php
+* view: campusVENT VIEW.twig
+
+--
+
+### Event View
+This is the view when you click on an event in the archive. A "single view" if you will. 
+
+This view will interpret all of the info you add in the event back-end and display it. If the optional info is not input, the event post will ignore those pieces.
+
+--
+
+### Event Locations
+There are 2 choices for event locations. 
+* On Campus
+* Off Campus
+
+The default is off-campus, but by selecting "On Campus" in the event editor, you can choose an on-campus location in the dropdown. 
+
+These locations  are managed through a custom taxonomy called "locations". This is an event-only taxonomy. Navigate to Events > locations in your dashboard to add/remove or edit the locations. 
+Locations have 3 important fields:
+* Title (The regular title field)
+* Coordinates (field marked as such)
+* Address (field marked as such)
+
+If you select an on-campus location, the event view will display your custom map with a zoomed in view. If off-campus is selected and a location has been chosen, a nearly identical map with a zoomed out view will be displayed.
+
+Note: A meta box in the sidebar may display in your event editor called "Locations". This can ignored. Locations are associated through the "on-campus" dropdown only.
+
+--
+
+### Adding an Event
+Navigate to the campus hosting the event. (Or simply log in if your user isn't a Super Admin)
+Find "Events" in the Admin dashboard left sidebar. Under this, select "Add New"
+Add title as well as mandatory fields such as dates and description.
+(Recommended) Add additional fields such as location, video, registration call to action.
+Add Ministry category this event belongs to.
+
+--
+
+### Managing Categories
+As stated above, events tied to a category will be displayed on ministry pages.
+
+You can add categories while you're creating/editing event posts, or you can manage categories through Events>Categories in the Admin dashboard.
+
+Ministries connect themselves to their events by editing the "Event Categories" field in the Ministry page editor.
+
+--
+
+### Badges
+Badges can be added from Event posts to display on the home page.
+
+There is a separate Meta Box on each Event post editor for Badges. Check the Badges documentation for more info.
+
+--
+
+### Misc Details
+To hide an event from archives, choose "hidden" as an event category.
+At the moment, the support for cross-campus events is sparse.
