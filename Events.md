@@ -40,7 +40,10 @@ There are 2 choices for event locations.
 * On Campus
 * Off Campus
 
-The default is off-campus, but by selecting "On Campus" in the event editor, you can choose an on-campus location in the dropdown. 
+The default is off-campus. You can search for locations in the "search for a location" input field. This can be either the name of the location like "Bayside Church", or an address. 
+_Note: If you do search by location name and the pin gets populated successfully, click the location icon next to the populated title. This is needed to include the address in the event._
+
+By selecting "On Campus" in the event editor, you can choose an on-campus location in the dropdown. 
 
 These locations  are managed through a custom taxonomy called "locations". This is an event-only taxonomy. Navigate to Events > locations in your dashboard to add/remove or edit the locations. 
 Locations have 3 important fields:
