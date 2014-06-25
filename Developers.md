@@ -1,7 +1,7 @@
-1. Wordpress
-1. Timber
-1. Controllers & Views
-1. Pushing Changes
+1. [Wordpress](#wordpress)
+1. [Timber](#timber)
+1. [Controllers & Views](#controllers-views)
+1. [Pushing Changes](#pushing-changes)
 
 ----
 
