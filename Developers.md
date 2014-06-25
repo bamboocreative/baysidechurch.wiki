@@ -1,6 +1,6 @@
 1. [Wordpress](#wordpress)
 1. [Timber](#timber)
-1. [Controllers & Views](#controllers-views)
+1. [Controllers & Views](#controllers--views)
 1. [Pushing Changes](#pushing-changes)
 
 ----
