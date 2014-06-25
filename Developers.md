@@ -1,6 +1,6 @@
 1. [Wordpress](#wordpress)
 1. [Timber](#timber)
-1. [Controllers & Views](#controllers--views)
+1. [Bootstrap](#bootstrap)
 1. [Pushing Changes](#pushing-changes)
 
 ----
@@ -13,11 +13,19 @@
 --
 
 ### Timber
+The site's controller/view model is entirely based on [Timber: Twig for Wordpress](http://upstatement.com/timber/). You can find [the docs here](https://github.com/jarednova/timber/wiki).
+
+Basically, the standard wordpress templates act as controllers and the twig files are the views. For example, your PHP goes in single.php, that loads single.twig while passing in all the variables you need through the built in $context, and the twig files use for loops and if stamenets along with HTML to create your
 
 --
 
-### Controllers & Views
+### Bootstrap
+
+CSS: All CSS is actually SASS that should be compiled locally. I use codekit, but you can use other apps or even the Ruby gem for the command line. The input file is`bootstrap/scss/bootstrap.scss`, but most of your custom scss will be under `library/custom_scss`.
+
+JS: All the JS you'll need is at `bootstrap/js/bootstrap.js`
 
 --
 
 ### Pushing Changes
+The project is hosted as a private Beanstalk app repo, so check the project's Basecamp for instructions.
