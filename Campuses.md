@@ -21,4 +21,4 @@ Campus options can be found under "options" in a campus' Wordpress dashboard lef
 Note: to add events to the campus homepage, select the "homepage" event category while editing an event.
 
 ----
-Curious about how the campuses work technically? Check out the Multisite page in this wiki.
+Curious about how the campuses work technically? Check out the [Multisite page](https://github.com/bamboocreative/baysidechurch/wiki/WP-Multisite) in this wiki.
