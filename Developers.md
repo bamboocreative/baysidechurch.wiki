@@ -1,3 +1,9 @@
+----
+
+**This is info that will be helpful for developers contributing to this project.**
+
+----
+
 1. [Wordpress](#wordpress)
 1. [Timber](#timber)
 1. [Bootstrap](#bootstrap)
