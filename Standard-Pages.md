@@ -28,3 +28,8 @@ This is a page template that should be chosen while creating a standard page. De
 
 #### Contact Page
 This is a page template that should be chosen while creating a standard page. Contact pages only require a gravity form selected, an about paragraph, and will pull in all other content from the campus options settings.
+
+--
+
+#### Parking & Shuttle Page
+This page is intended to be created by using a **Destination page template**. Info can be seen above.
