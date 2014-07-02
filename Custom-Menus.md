@@ -5,17 +5,17 @@ The Menu name is very important. They should be named:
 * About
 * Campus
 * Footer
-* Ministry
+* Ministries
 
 Note: These menus remain constant for mobile navigation as well.
 
-**About**, **Campus**, and **Ministry** auto-populate the sub-navigation menu for the the site. Users view these by selecting the respective menu item in the navigation. 
+**About**, **Campus**, and **Ministries** auto-populate the sub-navigation menu for the the site. Users view these by selecting the respective menu item in the navigation. 
 **Footer** is shown under "quick links" in your Campus' footer.
 
 --
 
 ### Editing Custom Menus
-About, Campus, and Ministry menus work with a 2 layer process. To edit these layers, drag menu items horizontally in the menu editor. Items that are leftmost are the first layer items, like so:
+About, Campus, and Ministries menus work with a 2 layer process. To edit these layers, drag menu items horizontally in the menu editor. Items that are leftmost are the first layer items, like so:
 
 -Layer 1
 
