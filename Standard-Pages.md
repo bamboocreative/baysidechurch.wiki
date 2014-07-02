@@ -32,4 +32,4 @@ This is a page template that should be chosen while creating a standard page. Co
 --
 
 #### Parking & Shuttle Page
-This page is intended to be created by using a **Destination page template**. Info can be seen above.
+This page should be created by using a **Destination page template**. Info can be seen above.
