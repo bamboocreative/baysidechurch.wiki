@@ -1,4 +1,4 @@
-**About Custom Menus**
+### About Custom Menus
 Each campus supports 4 different custom menus, manageable by Wordpress.To find these menus, navigate to your campus dashboard, then "Appearance > Menus" in the left sidebar. Find the "Select a menu to edit" dropdown.
 
 The Menu name is very important. They should be named:
