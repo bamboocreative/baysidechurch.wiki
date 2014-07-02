@@ -1,10 +1,10 @@
-### Statement of Faith
+#### Statement of Faith
 /faith on any campus loads a static page devoted to statement of faith. 
 This content is loaded through the template and is not editable within Wordpress.
 
 --
 
-### Core Values
+#### Core Values
 /values on any campus loads a static page devoted to Core Values.
 This content is loaded through the template and is not editable within Wordpress.
 
@@ -23,3 +23,8 @@ This is a page template that should be chosen while creating a standard page. Th
 
 #### Destination Pages
 This is a page template that should be chosen while creating a standard page. Destination pages offer fields to highlight features as well as a custom map with location and contact info. This page type is perfect for Event Accommodations or the Café/Bookstore on your campus.
+
+--
+
+#### Contact Page
+This is a page template that should be chosen while creating a standard page. Contact pages only require a gravity form selected, an about paragraph, and will pull in all other content from the campus options settings.
