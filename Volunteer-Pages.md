@@ -38,3 +38,6 @@ And works great for the staging server:
 ```
 http://granitebay.bayside-staging.com/volunteer-form/?events=true
 ```
+Note: Each field should have a separate parameter name. 
+
+Note: The value can be seen by selecting **show values** while editing a textbox field.
