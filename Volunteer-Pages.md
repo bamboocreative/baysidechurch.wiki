@@ -36,5 +36,5 @@ http:////campus.domain.com/volunteer-form-page/?events=true
 This will auto select the _Upcoming Events_ checkbox.
 And works great for the staging server:
 ```
-http://granitebay.bayside-staging.com/volunteer-form-page/?events=true
+http://granitebay.bayside-staging.com/volunteer-form/?events=true
 ```
