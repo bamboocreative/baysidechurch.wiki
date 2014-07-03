@@ -17,7 +17,7 @@ This is a page template you should choose on the right hand sidebar of any page 
 
 Note: The Call to actions should be linked under the Volunteer module content editor. The URL should be:
 ```
-//campus.domain.com/volunteer-form-page/?parameter-name=value
+http:////campus.domain.com/volunteer-form-page/?parameter-name=value
 ```
 This URL will dynamically populate the `parameter-name` field with `value`. More about this below.
 
@@ -31,10 +31,10 @@ Note: The _Volunteer Form Page_ should just be a standard page that hosts the _V
 
 We want **dynamic field population** for the volunteer form, so we do that through the URL bar. Gravity forms has an advanced setting in each field where you can enable dynamic population and select a parameter name. If I have a checkbox field and the value for _Upcoming Events_ = **true**, and my checkbox field _dynamic parameter_ = **events**, my URL should be:
 ```
-//campus.domain.com/volunteer-form-page/?events=true
+http:////campus.domain.com/volunteer-form-page/?events=true
 ```
 This will auto select the _Upcoming Events_ checkbox.
 And works great for the staging server:
 ```
-//granitebay.bayside-staging.com/volunteer-form-page/?events=true
+http://granitebay.bayside-staging.com/volunteer-form-page/?events=true
 ```
