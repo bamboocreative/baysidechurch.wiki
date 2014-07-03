@@ -34,3 +34,7 @@ We want **dynamic field population** for the volunteer form, so we do that throu
 //campus.domain.com/volunteer-form-page/?events=true
 ```
 This will auto select the _Upcoming Events_ checkbox.
+And works great for the staging server:
+```
+//granitebay.bayside-staging.com/volunteer-form-page/?events=true
+```
