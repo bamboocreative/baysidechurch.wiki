@@ -40,5 +40,5 @@ The project is hosted as a private Beanstalk app repo, so check the project's Ba
 --
 
 ### Amazon S3 Media
-Every piece of media that is uploaded to wordpress does not upload the asset to the Amazon EC2 server. It actually uploads it to an external Amazon S3 bucket so the app server doesn't have to handle that request. An example of a link to the bucket is: 
+Every piece of media that is uploaded to wordpress does not upload the asset to the Amazon EC2 server. It actually uploads it to an external Amazon S3 bucket so the app server doesn't have to handle all of those asset http requests. An example of a link to the bucket is: 
 https://s3-us-west-1.amazonaws.com/baysideonline4.0/wp-content/uploads/2011/05/02212010.pdf
