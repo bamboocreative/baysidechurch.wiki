@@ -8,6 +8,7 @@
 1. [Timber](#timber)
 1. [Bootstrap](#bootstrap)
 1. [Pushing Changes](#pushing-changes)
+1. [Amazon S3 Media](#amazon-s3-media)
 
 ----
 
@@ -35,3 +36,9 @@ JS: All the JS you'll need is at `bootstrap/js/bootstrap.js`
 
 ### Pushing Changes
 The project is hosted as a private Beanstalk app repo, so check the project's Basecamp for instructions.
+
+--
+
+### Amazon S3 Media
+Every piece of media that is uploaded to wordpress does not upload the asset to the Amazon EC2 server. It actually uploads it to an external Amazon S3 bucket so the app server doesn't have to handle that request. An example of a link to the bucket is: 
+https://s3-us-west-1.amazonaws.com/baysideonline4.0/wp-content/uploads/2011/05/02212010.pdf
