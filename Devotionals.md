@@ -1,6 +1,6 @@
 1. [About Devotionals](#about)
 1. [Adding a Devotional](#adding-a-devotional)
-1. Devotional Series
+1. [Devotional Series](#devotional-series)
 
 ---
 ### About
@@ -17,3 +17,8 @@ Devotionals are very similar to weekends. They appear on the main "Bayside Churc
 * Select the devotional series in the right sidebar.
 * Preview the devotional and make sure everything looks good.
 * You can either publish immediately, or schedule it in the future. If you're scheduling these for daily use, input 0:01 for the time. This will be published at 12:01am.
+
+--
+
+### Devotional Series
+If you need to add a devotional series, check out the documentation here.
