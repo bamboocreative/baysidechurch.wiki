@@ -21,4 +21,4 @@ Devotionals are very similar to weekends. They appear on the main "Bayside Churc
 --
 
 ### Devotional Series
-If you need to add a devotional series, check out the documentation here.
+If you need to add a devotional series, check out the documentation [here](https://github.com/bamboocreative/baysidechurch/wiki/Weekend-&-Devotional-Series).
