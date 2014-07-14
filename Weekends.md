@@ -9,7 +9,7 @@ Devotionals are very similar to weekends. They appear on the main "Bayside Churc
 --
 
 ### Adding a Weekend
-> To add or edit devotionals, you must but a "Bayside Church" campus admin.
+> To add or edit weekend, you must but a "Bayside Church" campus admin.
 
 * Log into Wordpress and navigate to the "Bayside Church" campus. 
 * Click on Weekends in the sidebar, and then "add weekend".
