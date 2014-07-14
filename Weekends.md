@@ -4,7 +4,7 @@
 
 ---
 ### About
-Devotionals are very similar to weekends. They appear on the main "Bayside Church" campus Devotionals page at /devotionals. This page is not campus-specific, but a user's cookied campus' headers and footers will be displayed.
+Weekends are very similar to Devotionals. They appear on the main "Bayside Church" campus Media page at /media. This page is not campus-specific, but a user's cookied campus' headers and footers will be displayed.
 
 --
 
