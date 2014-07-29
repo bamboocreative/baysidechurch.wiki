@@ -45,9 +45,7 @@ _Note: If you do search by location name and the pin gets populated successfully
 
 By selecting "On Campus" in the event editor, you can choose an on-campus location in the dropdown. 
 
-```
-NOTE: If the location map is displaying an 80% width gray bar over it, just resize your browser window to fix it.
-```
+_NOTE: If the location map is displaying an 80% width gray bar over it, just resize your browser window and it should fix itself._
 
 These locations  are managed through a custom taxonomy called "locations". This is an event-only taxonomy. Navigate to Events > locations in your dashboard to add/remove or edit the locations. 
 Locations have 3 important fields:
