@@ -4,7 +4,7 @@
 1. [Adding an Event](#adding-an-event)
 1. [Managing Categories](#managing-categories)
 1. [Badges](#badges)
-1. [Repeating Events](#repeating-events)
+1. [Recurring Events](#recurring-events)
 1. [Misc Details](#misc-details)
 
 ---
@@ -81,12 +81,13 @@ Ministries connect themselves to their events by editing the "Event Categories" 
 ### Badges
 Badges can be added from Event posts to display on the home page.
 
-There is a separate Meta Box on each Event post editor for Badges. Check the Badges documentation for more info.
+There is a separate Meta Box on each Event post editor for Badges. Check the [Badges documentation](https://github.com/bamboocreative/baysidechurch/wiki/Badges) for more info.
 
 --
 
-### Repeating Events
+### Recurring Events
 Docs coming soon.
+
 
 --
 
