@@ -96,9 +96,12 @@ There are 3 types of recurring events: Weekly, Every Other Week, and Custom Patt
 * Weekly events occur every single week at the same time. _Example: My small group meets every Wednesday at 8:00pm._
 * Every Other Week events occur every other week at the same time. _Example: Our youth leaders meet every other Tuesday at 7:00pm._
 
-When you save/update your weekly/EOW events, there is a task that is set up in the system. This task runs at the end date for the event. When this task runs, it updates the start & end dates of your event to the next occurrence. _Example: My start date is 8/1/14@5:00pm and my end date is 8/1/14@8:00pm. At 8/1/14@8:00pm, the system task will run. If the event is weekly, the new dates will be 8/7/14@5:00pm - 8/7/14@8:00pm. If the event is EOW, the new dates will be 8/14/14@5:00pm - 8/14/14@8:00pm_
+When you save/update your weekly/EOW events, there is a task that is set up in the system. This task runs at the end date for the event. When this task runs, it updates the start & end dates of your event to the next occurrence. _Example: My start date is (8/1/14@5:00pm) and my end date is (8/1/14@8:00pm). At (8/1/14@8:00pm), the system task will run. If the event is weekly, the new dates will be (8/8/14@5:00pm - 8/8/14@8:00pm). If the event is EOW, the new dates will be (8/15/14@5:00pm - 8/15/14@8:00pm)_
+
+The **Repeat Until** field exists for recurring events to have an expiration date. You should set this date to the day after your last event occurrence(Any time is ok). For example, If my recurring event stops at the beginning of Summer, and my last event ends 6/10/14@8:00pm, I will set my **Repeat Until** date for 6/11/14@12:00am. After the last event date, the system task will fall off & your event will remain in the Wordpress database.
 
 #### Custom Pattern Events
+
 * Custom Pattern events have some other pattern for recurrence. _Example: Pacesetters meet August 5th @ 5:00pm, August 19th @ 7:15, and August 30th @ 8:00pm_
 
 More info coming soon.
