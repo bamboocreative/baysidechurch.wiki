@@ -1,10 +1,11 @@
 1. [Event Archive](#event-archive)
-2. [Event View](#event-view)
-3. [Event Locations](#event-locations)
-4. [Adding an Event](#adding-an-event)
-5. [Managing Categories](#managing-categories)
-6. [Badges](#badges)
-7. [Misc Details](#misc-details)
+1. [Event View](#event-view)
+1. [Event Locations](#event-locations)
+1. [Adding an Event](#adding-an-event)
+1. [Managing Categories](#managing-categories)
+1. [Badges](#badges)
+1. [Repeating Events](#repeating-events)
+1. [Misc Details](#misc-details)
 
 ---
 
@@ -81,6 +82,11 @@ Ministries connect themselves to their events by editing the "Event Categories" 
 Badges can be added from Event posts to display on the home page.
 
 There is a separate Meta Box on each Event post editor for Badges. Check the Badges documentation for more info.
+
+--
+
+### Repeating Events
+Docs coming soon.
 
 --
 
