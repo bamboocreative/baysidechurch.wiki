@@ -86,7 +86,11 @@ There is a separate Meta Box on each Event post editor for Badges. Check the [Ba
 --
 
 ### Recurring Events
-Docs coming soon.
+Recurring events are added just like standard events, with the addition of activating the "Recurring Events Options" box below the text section in the event editor.
+
+There are 3 types of recurring events: Weekly, Every Other Week, and Custom Pattern.
+
+More info coming soon.
 
 
 --
