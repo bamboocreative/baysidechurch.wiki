@@ -9,7 +9,7 @@
 
 ---
 
-### Event Archive 
+# Event Archive 
 The archive view is shown on the "/events" page as well as Ministry and Campus pages. The archive will display the event thumbnail, a trimmed description, and some event details with a "read more" button.
 
 **Events Page** -
@@ -29,14 +29,14 @@ Events only with the category "Homepage" will be displayed on the campus home pa
 
 --
 
-### Event View
+# Event View
 This is the view when you click on an event in the archive. A "single view" if you will. 
 
 This view will interpret all of the info you add in the event back-end and display it. If the optional info is not input, the event post will ignore those pieces.
 
 --
 
-### Event Locations
+# Event Locations
 There are 2 choices for event locations. 
 * On Campus
 * Off Campus
@@ -60,7 +60,7 @@ Note: A meta box in the sidebar may display in your event editor called "Locatio
 
 --
 
-### Adding an Event
+# Adding an Event
 1. Navigate to the campus hosting the event. (Or simply log in if your user isn't a Super Admin)
 2. Find "Events" in the Admin dashboard left sidebar. Under this, select "Add New"
 3. Add title as well as mandatory fields such as dates and description.
@@ -69,7 +69,7 @@ Note: A meta box in the sidebar may display in your event editor called "Locatio
 
 --
 
-### Managing Categories
+# Managing Categories
 As stated above, events tied to a category will be displayed on ministry pages.
 
 You can add categories while you're creating/editing event posts, or you can manage categories through Events>Categories in the Admin dashboard.
@@ -78,23 +78,33 @@ Ministries connect themselves to their events by editing the "Event Categories" 
 
 --
 
-### Badges
+# Badges
 Badges can be added from Event posts to display on the home page.
 
 There is a separate Meta Box on each Event post editor for Badges. Check the [Badges documentation](https://github.com/bamboocreative/baysidechurch/wiki/Badges) for more info.
 
 --
 
-### Recurring Events
-Recurring events are added just like standard events, with the addition of activating the "Recurring Events Options" box below the text section in the event editor.
+# Recurring Events
+Recurring events are added just like standard events, with the addition of activating the "Recurring Events Options" box below the "event fields" in the event editor.
+
+> Note: You can monitor all system tasks by navigating to TOOLS>Crontrol in the WP dashboard. Weekly and EOW(Every Other Week) events are set up as 1 tasks, but Custom Pattern events are set up as 1 task for each occurrence.
 
 There are 3 types of recurring events: Weekly, Every Other Week, and Custom Pattern.
 
-More info coming soon.
+#### Weekly and Every Other Week Events 
+* Weekly events occur every single week at the same time. _Example: My small group meets every Wednesday at 8:00pm._
+* Every Other Week events occur every other week at the same time. _Example: Our youth leaders meet every other Tuesday at 7:00pm._
 
+When you save/update your weekly/EOW events, there is a task that is set up in the system. This task runs at the end date for the event. When this task runs, it updates the start & end dates of your event to the next occurrence. _Example: My start date is 8/1/14@5:00pm and my end date is 8/1/14@8:00pm. At 8/1/14@8:00pm, the system task will run. If the event is weekly, the new dates will be 8/7/14@5:00pm - 8/7/14@8:00pm. If the event is EOW, the new dates will be 8/14/14@5:00pm - 8/14/14@8:00pm_
+
+#### Custom Pattern Events
+* Custom Pattern events have some other pattern for recurrence. _Example: Pacesetters meet August 5th @ 5:00pm, August 19th @ 7:15, and August 30th @ 8:00pm_
+
+More info coming soon.
 
 --
 
-### Misc Details
+# Misc Details
 * To hide an event from archives, choose "hidden" as an event category.
 * At the moment, the support for cross-campus events is sparse.
