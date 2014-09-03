@@ -104,7 +104,10 @@ The **Repeat Until** field exists for recurring events to have an expiration dat
 
 * Custom Pattern events have some other pattern for recurrence. _Example: Pacesetters meet August 5th @ 5:00pm, August 19th @ 7:15, and August 30th @ 8:00pm_
 
-More info coming soon.
+Custom Pattern Events are added with a repeater field of dates. You can add as many as you need(for system speed, you should limit this to ~10).
+* For the example above, you should set the start date of the event to (8/05/14@5:00pm) and the end date to (8/30/14@10:00pm). The website will display a span of dates: Aug 5 - 30, 2014
+* Each custom "date" should be start date of that event occurrence.
+* For the example above, the custom dates would be (8/05/14@5:00pm),(8/19/14@7:15pm), and (8/30/14@6:00pm). Once these dates hit, the system task will update only the "Start Date" of your event to the next occurrence. 
 
 --
 
