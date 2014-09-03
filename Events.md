@@ -88,7 +88,7 @@ There is a separate Meta Box on each Event post editor for Badges. Check the [Ba
 # Recurring Events
 Recurring events are added just like standard events, with the addition of activating the "Recurring Events Options" box below the "event fields" in the event editor.
 
-> Note: You can monitor all system tasks by navigating to TOOLS>Crontrol in the WP dashboard. Weekly and EOW(Every Other Week) events are set up as 1 tasks, but Custom Pattern events are set up as 1 task for each occurrence. If you need to delete a "bs_repeat_event" or "bs_repeat_custom_event" task(tasks are usually automatically deleted), just click the "delete" button.
+> Note: You can monitor all system tasks by navigating to TOOLS>Crontrol in the WP dashboard. Weekly and EOW(Every Other Week) events are set up as 1 tasks, but Custom Pattern events are set up as 1 task for each occurrence. If you need to delete a "bs_repeat_event" or "bs_repeat_custom_event" task(tasks are usually automatically deleted), just click the "delete" button. If you run tasks manually, be sure to refresh your event editor page as well to avoid duplicate tasks.
 
 There are 3 types of recurring events: Weekly, Every Other Week, and Custom Pattern.
 
