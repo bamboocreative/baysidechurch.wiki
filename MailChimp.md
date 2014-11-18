@@ -7,6 +7,7 @@ This documentation will go over the steps involved in sending a weekly email for
 	* [Content](#content)
 	* [Main Links](#main-links)
 3. [Email Tips](#email-tips)
+4. [Resources](#resources)
 
 ---
 
@@ -29,6 +30,7 @@ This documentation assumes you have the following:
 	* Fill out a name under *name your campaign*
 		* I currently use `type of email - weekend date` i.e. `All Church Email - 05/22/2016`
 	* Fill out email subject
+	* You don't need to worry about all the extra information below this box. In the event that you need to change the `from name` (sometimes changed in advancement emails) you would edit this here.
 	* Click `next`
 3. The templates are located under *saved templates* — they're labeled according to the number of subjects.
 
@@ -95,3 +97,12 @@ These are some general tips to make sure that your emails are consistent and rea
 * Double-spaces after periods. Since the font-size is large on these templates, the spacing will look a bit odd. 
 
 ![MailChimp Editor](https://s3-us-west-1.amazonaws.com/baysideonline4.0/wp-content/uploads/2014/11/chimp-editor.png)
+
+--
+
+### Resources
+MailChimp provides a ton of great information with articles and videos on how to write more successful emails, this is a quick list.
+
+* [How to Write Effective Subject Lines](http://kb.mailchimp.com/delivery/deliverability-research/write-effective-subject-lines)
+* [The Secret Formula For Subject Lines](http://mailchimp.com/resources/research/email-marketing-subject-line-comparison/#section_the_secret_formula_for_subject_lines)
+* [Email Guides](http://mailchimp.com/resources/guides/)
