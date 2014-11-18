@@ -67,6 +67,12 @@ This is the same as headers, with the exception of inline links.
 
 	![How to manage and edit links.](https://s3-us-west-1.amazonaws.com/baysideonline4.0/wp-content/uploads/2014/11/inline-links1.png)
 
+##### Email Teaser Section
+
+This section (pictured in the editor below) is really important to engagement. It's the second thing the user sees, after the subject line. Usually we use something relevant to the first paragraph of the email, but you can use anything that is engaging and relevant.
+
+![Email Teaser section](https://s3-us-west-1.amazonaws.com/baysideonline4.0/wp-content/uploads/2014/11/teaser.png)
+
 #### Main Links
 
 **Editing Links**
