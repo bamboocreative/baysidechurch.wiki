@@ -49,7 +49,7 @@ Generally, it's much faster to input each content type one at a time. For exampl
 #### Headings
 1. Click the header you want to change.
 2. Paste in or fill in the copy.
-3. If the heading style is changed, it might mean that you are copying from an external editor that is applying extraneous styling (pages, Microsoft word, etc). To prevent this, you can use `Shift-Option-Command-V` (Paste and Match Style).
+3. If the heading style is changed, it might mean that you are copying from an external editor that is applying extraneous styling (pages, Microsoft word, etc). To prevent this, you can right click and select "Paste and Match Style".
 
 #### Content
 This is the same as headers, with the exception of inline links. 
