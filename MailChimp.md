@@ -101,7 +101,7 @@ These are some general tips to make sure that your emails are consistent and rea
 --
 
 ### Resources
-MailChimp provides a ton of great information with articles and videos on how to write more successful emails, this is a quick list.
+MailChimp provides a ton of great information with articles and videos on how to write more successful emails.
 
 * [How to Write Effective Subject Lines](http://kb.mailchimp.com/delivery/deliverability-research/write-effective-subject-lines)
 * [The Secret Formula For Subject Lines](http://mailchimp.com/resources/research/email-marketing-subject-line-comparison/#section_the_secret_formula_for_subject_lines)
