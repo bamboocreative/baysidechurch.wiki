@@ -1,21 +1,20 @@
 ### About Custom Menus
-Each campus supports 4 different custom menus, manageable by Wordpress.To find these menus, navigate to your campus dashboard, then "Appearance > Menus" in the left sidebar. Find the "Select a menu to edit" dropdown.
+Each campus supports 3 different custom menus, manageable by Wordpress.To find these menus, navigate to your campus dashboard, then "Appearance > Menus" in the left sidebar. Find the "Select a menu to edit" dropdown.
 
 The Menu name is very important. They should be named:
 * About
-* Campus
 * Footer
 * Ministries
 
 Note: These menus remain constant for mobile navigation as well.
 
-**About**, **Campus**, and **Ministries** auto-populate the sub-navigation menu for the the site. Users view these by selecting the respective menu item in the navigation. 
+**About** and **Ministries** auto-populate the sub-navigation menu for the the site. Users view these by selecting the respective menu item in the navigation. 
 **Footer** is shown under "quick links" in your Campus' footer.
 
 --
 
 ### Editing Custom Menus
-About, Campus, and Ministries menus work with a 2 layer process. To edit these layers, drag menu items horizontally in the menu editor. Items that are leftmost are the first layer items, like so:
+About and Ministries menus work with a 2 layer process. To edit these layers, drag menu items horizontally in the menu editor. Items that are leftmost are the first layer items, like so:
 
 -Layer 1
 
