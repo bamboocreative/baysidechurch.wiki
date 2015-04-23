@@ -1,4 +1,4 @@
-![](https://raw.githubusercontent.com/bamboocreative/baysidechurch/master/docs.svg)
+![](https://raw.githubusercontent.com/bamboocreative/baysidechurch/master/docs.png)
 
 #### Welcome to the BaysideOnline 4.0 wiki! 
 
